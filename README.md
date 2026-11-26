@@ -56,9 +56,12 @@ A browser game I built in 2024 during my Unitec bachelor of computing systems, u
 
 [Play the game](https://quintongillanders.github.io/wormcatchinggame.github.io/) · [Read the case study](https://quinton-portfolio-nine.vercel.app/wormcatchinggame)
 
+### TutorOS
+
+TutorOS was a project designed to help tutors keep track of their students. The prototype was completed in November 2026 and will not be released to the public.
+
 ## Projects I'm working on
 
-- **TutorOS:** More details on TutorOS will be shared in the coming months.
 - **Hazard ID:** A hazard identification and tracking tool built to help streamline safety reporting and risk management workflows. Coming soon!
 
 ## My toolkit
